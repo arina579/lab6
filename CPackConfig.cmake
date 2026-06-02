@@ -1,0 +1,24 @@
+set(CPACK_PACKAGE_NAME "lab6")
+set(CPACK_PACKAGE_VENDOR "Afonina Arina")
+set(CPACK_PACKAGE_CONTACT "arinaafonina050607@gmail.com")
+set(CPACK_PACKAGE_DESCRIPTION_SUMMARY "Laboratory work 6: Formatter and Solver Applications")
+
+set(CPACK_PACKAGE_VERSION "${PRINT_VERSION}")
+set(CPACK_PACKAGE_VERSION_MAJOR "${PRINT_VERSION_MAJOR}")
+set(CPACK_PACKAGE_VERSION_MINOR "${PRINT_VERSION_MINOR}")
+set(CPACK_PACKAGE_VERSION_PATCH "${PRINT_VERSION_PATCH}")
+
+if(WIN32)
+    set(CPACK_GENERATOR "WIX;ZIP")
+else()
+    set(CPACK_GENERATOR "DEB;RPM;TGZ")
+    
+    set(CPACK_DEBIAN_PACKAGE_NAME "lab6")
+    set(CPACK_DEBIAN_PACKAGE_MAINTAINER "Afonina Arina <arinaafonina050607@gmail.com>")
+    
+    set(CPACK_RPM_PACKAGE_LICENSE "MIT")
+    set(CPACK_RPM_PACKAGE_GROUP "Development/Tools")
+endif()
+
+include(CPack)
+
